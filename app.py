@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 data = {
-    "Ho_ten": ["An", "Bình", "Chi", "Dũng", "Hà", "Lan", "Minh", "Nam", "Phúc", "Trang"],
+    "Ho_ten": ["Nguyễn Văn An", "Trần Thị Bình", "Lê Thị Chi", "Phạm Tiến Dũng", "Hoàng Thu Hà", "Vũ Ngọc Lan", "Đặng Quang Minh", "Bùi Hoài Nam", "Đỗ Hồng Phúc", "Ngô Thu Trang"],
     "Chuyen_can": [8, 9, 7, 10, 8, 6, 9, 7, 8, 10],
     "Giua_ky":    [7.5, 8, 6, 9, 7, 5.5, 8.5, 6.5, 7.5, 9.5],
     "Cuoi_ky":    [8, 8, 6.5, 9, 7, 4, 8.5, 4.5, 3.5, 9]
