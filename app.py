@@ -64,6 +64,8 @@ ax.set_title("Điểm tổng kết của 10 sinh viên")
 ax.set_xlabel("Tên sinh viên")
 ax.set_ylabel("Điểm tổng kết")
 ax.set_ylim(0, 10)
+plt.setp(ax.get_xticklabels(), rotation=45, ha="right")
+fig.tight_layout()
 st.pyplot(fig)
 
 # Thông tin người tạo (SỬA LẠI CHO ĐÚNG)
